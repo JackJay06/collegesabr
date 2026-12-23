@@ -1,0 +1,11 @@
+Package: collegesabr
+Title: College Baseball Metrics from TrackMan Data
+Version: 0.0.0.9000
+Authors@R: 
+    person("Jack", "Jay", , "jackwjay@gmail.com", role = c("aut", "cre"))
+Description: Calculates Statcast-style metrics, such as hard-hit rate,
+    from college baseball TrackMan data.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.0.0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
